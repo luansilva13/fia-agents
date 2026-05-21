@@ -487,19 +487,6 @@ Resposta é exibida
 
 ---
 
-# 🧪 Avaliação do Laboratório
-
-| Critério | Peso |
-|---|---|
-| Funcionamento | 30% |
-| Uso de RAG | 20% |
-| Ferramentas | 15% |
-| Especialização | 15% |
-| Interface | 10% |
-| Relatório | 10% |
-
----
-
 # 📊 Sugestão de Relatório
 
 Cada grupo deve entregar:
@@ -553,50 +540,6 @@ Este laboratório possui limitações intencionais para fins educacionais:
 - sem banco de dados
 - sem observabilidade
 - sem controle avançado de agentes
-
----
-
-# 🚀 Possíveis Extensões
-
-## Agentes Avançados
-
-Adicionar:
-
-- Tool Calling
-- ReAct
-- Planejamento
-- Multiagentes
-
----
-
-## Multimodalidade
-
-Adicionar:
-
-- imagens
-- OCR
-- áudio
-- vídeo
-
----
-
-## Persistência
-
-Adicionar:
-
-- PostgreSQL
-- Redis
-- ChromaDB
-
----
-
-## Observabilidade
-
-Adicionar:
-
-- LangSmith
-- OpenTelemetry
-- logs estruturados
 
 ---
 
@@ -656,30 +599,6 @@ Este laboratório permite explorar:
 - Milvus
 
 ---
-
-# 👨‍🏫 Sugestão de Aula
-
-| Tempo | Atividade |
-|---|---|
-| 20 min | Introdução teórica |
-| 20 min | Demonstração |
-| 60 min | Implementação |
-| 20 min | Experimentos |
-| 20 min | Apresentação |
-
----
-
-# ✅ Resultado Esperado
-
-Ao final do laboratório os alunos terão construído:
-
-- um agente funcional
-- um pipeline RAG
-- integração com ferramentas
-- interface conversacional
-- execução local com LLM open source
-
-Além disso, terão compreendido os fundamentos arquiteturais utilizados em sistemas modernos de IA generativa e agentes inteligentes.
 
 ---
 

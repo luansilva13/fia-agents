@@ -160,7 +160,7 @@ Antes de iniciar, certifique-se de possuir:
 ## 1. Clonar Repositório
 
 ```bash
-git clone https://github.com/seu-repo/agent_lab.git
+git clone https://github.com/luansilva13/fia-agents.git
 
 cd agent_lab
 ```

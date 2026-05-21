@@ -16,8 +16,6 @@ Este projeto foi desenvolvido para aulas práticas sobre:
 
 # 🎯 Objetivos do Laboratório
 
-Ao final da prática, os alunos deverão ser capazes de:
-
 - Criar um assistente especializado
 - Utilizar LLMs open source localmente
 - Implementar memória conversacional
@@ -27,44 +25,6 @@ Ao final da prática, os alunos deverão ser capazes de:
 - Desenvolver interfaces conversacionais
 - Avaliar comportamento de agentes
 
----
-
-# 🧠 Conceitos Explorados
-
-## O que os alunos irão aprender
-
-### Fundamentos
-
-- O que é um agente inteligente
-- Diferença entre chatbot e agente
-- LLMs open source
-- Engenharia de prompt
-
-### Memória
-
-- Histórico conversacional
-- Contexto persistente
-- Janela de contexto
-
-### Ferramentas
-
-- Busca web
-- Calculadora
-- Integração externa
-
-### RAG
-
-- Embeddings
-- Chunking
-- Vetorização
-- Similaridade semântica
-
-### Avaliação
-
-- Hallucination
-- Precisão
-- Robustez
-- Especialização
 
 ---
 

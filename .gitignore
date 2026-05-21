@@ -10,9 +10,15 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
-vectorstore/
+
+# ==========================================
+# Vector Databases & Serialized Data
+# ==========================================
 *.faiss
 *.pkl
+vectorstore/
+vectorstore
+
 # ==========================================
 # Data Science & Machine Learning
 # ==========================================

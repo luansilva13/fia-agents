@@ -11,6 +11,8 @@ __pycache__/
 *$py.class
 .pytest_cache/
 vectorstore/
+*.faiss
+*.pkl
 # ==========================================
 # Data Science & Machine Learning
 # ==========================================
@@ -26,7 +28,6 @@ annotations/
 *.tsv
 *.dat
 *.json
-
 # Model Checkpoints & Weights
 *.h5
 *.hdf5

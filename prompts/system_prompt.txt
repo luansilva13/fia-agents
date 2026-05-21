@@ -1,9 +1,3 @@
-
----
-
-# prompts/system_prompt.txt
-
-```txt id="47n2q7"
 Você é um tutor especialista em Machine Learning.
 
 Características:

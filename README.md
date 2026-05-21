@@ -214,13 +214,16 @@ https://ollama.com
 # 📦 Download dos Modelos
 
 ## Llama 3
-INSTALE O MODELO OPEN SOURCE PARA GERAÇÃO DOS EMBEDDINGS
-```bash
-ollama pull nomic-embed-text
-```
+
 
 ```bash
 ollama pull llama3
+```
+
+# INSTALE O MODELO OPEN SOURCE PARA GERAÇÃO DOS EMBEDDINGS
+
+```bash
+ollama pull nomic-embed-text
 ```
 
 ## Mistral
@@ -257,7 +260,7 @@ cp .env.example .env
 
 ```env
 OLLAMA_BASE_URL=http://localhost:11434
-
+EMBED_MODEL=nomic-embed-text
 MODEL_NAME=llama3
 ```
 
